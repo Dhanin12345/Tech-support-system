@@ -1,0 +1,138 @@
+/* ==========================================================================
+   SupportPro – Responsive Stylesheet
+   Supports Desktop, Laptop, Tablet, Android & iPhone Viewports
+   ========================================================================== */
+
+/* Large Tablets & Small Laptops (<= 1120px) */
+@media (max-width: 1120px) {
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .chat-layout {
+    grid-template-columns: 260px 1fr;
+  }
+}
+
+/* Tablets & Mobile Landscape (<= 920px) */
+@media (max-width: 920px) {
+  .app-shell,
+  .app-shell.sidebar-collapsed {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .topbar {
+    padding: 0 1rem;
+  }
+
+  .topbar-search {
+    max-width: 240px;
+  }
+
+  .main-content {
+    padding: 1rem;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chat-layout {
+    grid-template-columns: 1fr;
+    height: auto;
+    min-height: 580px;
+  }
+
+  .chat-sidebar {
+    border-inline-end: 0;
+    border-bottom: 1px solid var(--border-color);
+    max-height: 240px;
+  }
+
+  .chat-main {
+    min-height: 400px;
+  }
+}
+
+/* Smartphones (<= 640px) */
+@media (max-width: 640px) {
+  .topbar {
+    gap: 0.5rem;
+    padding: 0 0.75rem;
+  }
+
+  .topbar-search {
+    display: none;
+  }
+
+  .role-pill {
+    display: none;
+  }
+
+  .page-title {
+    font-size: 1rem;
+  }
+
+  .page-subtitle {
+    display: none;
+  }
+
+  .kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .kpi-card {
+    padding: 0.85rem;
+  }
+
+  .kpi-value {
+    font-size: 1.35rem;
+  }
+
+  .filter-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-field {
+    min-width: 0;
+  }
+
+  .section-actions {
+    width: 100%;
+  }
+
+  .section-actions .btn {
+    flex: 1;
+  }
+
+  .chat-bubble {
+    max-width: 88%;
+  }
+
+  dialog.app-modal {
+    width: calc(100dvw - 1rem);
+    max-height: calc(100dvh - 1rem);
+  }
+
+  .modal-footer {
+    flex-wrap: wrap;
+  }
+}
+
+/* Compact Smartphones (<= 400px) */
+@media (max-width: 400px) {
+  .kpi-grid {
+    grid-template-columns: 1fr;
+  }
+}

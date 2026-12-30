@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') || 'light dark';
+    } catch (e) {}
+  </script>
+  <title>Sign In | SupportPro – Tech Support System</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+  <div class="auth-page">
+    <aside class="auth-showcase" aria-label="SupportPro platform overview">
+      <div class="auth-brand">
+        <img src="assets/icons/logo.svg" alt="SupportPro logo">
+        <div>
+          <div class="auth-brand-name">SupportPro</div>
+          <div style="font-size: 0.78rem; color: #CBD5E1;">Data Alcott Systems • WD-SW-004</div>
+        </div>
+      </div>
+
+      <div class="auth-hero-copy">
+        <h1>Modern Technical Support &amp; Helpdesk Operations</h1>
+        <p>Manage support tickets, SLA escalations, live customer chat, knowledge articles, agent KPIs, and audit-ready reports in one unified platform.</p>
+      </div>
+
+      <img class="auth-hero-img" src="assets/images/support-hero.svg" alt="SupportPro dashboard preview illustration">
+
+      <div class="auth-highlights">
+        <div class="auth-highlight-card">
+          <strong>Role-Based Portals</strong>
+          Tailored workflows for Admins, Support Agents, and Customers.
+        </div>
+        <div class="auth-highlight-card">
+          <strong>SLA &amp; Live Chat</strong>
+          Real-time simulated agent chat, SLA timers, and instant analytics.
+        </div>
+      </div>
+    </aside>
+
+    <main class="auth-form-panel">
+      <div class="auth-theme-wrap">
+        <button type="button" id="auth-theme-toggle" class="icon-btn" aria-label="Toggle color theme" title="Toggle color theme">
+          <span class="theme-icon-light" aria-hidden="true"><i class="fa-solid fa-moon"></i></span>
+          <span class="theme-icon-dark" aria-hidden="true"><i class="fa-solid fa-sun"></i></span>
+        </button>
+      </div>
+
+      <section class="auth-card" aria-labelledby="login-heading">
+        <h2 id="login-heading">Welcome back</h2>
+        <p class="auth-subtitle">Sign in to your SupportPro workspace</p>
+
+        <form id="login-form" novalidate>
+          <div class="form-group">
+            <label for="login-email">Email address <span aria-hidden="true">*</span></label>
+            <input type="email" id="login-email" name="email" class="form-control" placeholder="name@company.com" autocomplete="username" autocorrect="off" autocapitalize="none" spellcheck="false" required>
+          </div>
+
+          <div class="form-group">
+            <label for="login-password">Password <span aria-hidden="true">*</span></label>
+            <div class="password-wrap">
+              <input type="password" id="login-password" name="password" class="form-control" placeholder="Enter your password" autocomplete="current-password" minlength="6" required>
+              <button type="button" class="password-toggle" data-toggle-password="login-password" aria-pressed="false" aria-label="Show password">
+                <i class="fa-regular fa-eye" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="auth-row">
+            <label class="checkbox-inline" for="remember-me">
+              <input type="checkbox" id="remember-me" name="remember">
+              <span>Remember login</span>
+            </label>
+            <button type="button" id="forgot-password-btn" style="border:0;background:transparent;color:var(--primary);font-weight:600;cursor:pointer;padding:0;">Forgot password?</button>
+          </div>
+
+          <div id="login-error" class="form-error" role="alert" aria-live="polite" style="margin-bottom: 0.75rem;"></div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">
+            <i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i>
+            <span>Sign In</span>
+          </button>
+        </form>
+
+        <div class="demo-box">
+          <p class="demo-box-title">One-Click Demo Credentials</p>
+          <div class="demo-creds-grid">
+            <button type="button" class="demo-cred-btn" data-demo-role="admin">
+              <strong>Admin</strong>
+              admin@supportpro.io
+            </button>
+            <button type="button" class="demo-cred-btn" data-demo-role="agent">
+              <strong>Agent</strong>
+              agent@supportpro.io
+            </button>
+            <button type="button" class="demo-cred-btn" data-demo-role="customer">
+              <strong>Customer</strong>
+              customer@supportpro.io
+            </button>
+          </div>
+        </div>
+
+        <div class="security-notice">
+          <strong>Demo Security Notice:</strong> SupportPro is a frontend-only internship project using browser <code>LocalStorage</code>. Client-side authentication is for workflow demonstration only and is not production-grade security.
+        </div>
+
+        <p class="auth-footer-link">
+          Don't have an account? <a href="register.html">Create an account</a>
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <dialog id="forgot-password-modal" class="app-modal" closedby="any" aria-labelledby="fp-title">
+    <div class="modal-header">
+      <h1 class="modal-title" id="fp-title">Reset Demo Password</h1>
+      <button type="button" class="icon-btn" data-close-dialog="forgot-password-modal" aria-label="Close dialog">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+    <form id="forgot-password-form" class="modal-body" novalidate>
+      <p class="form-hint" style="margin-top:0;">Enter your registered email to reset your demo LocalStorage password.</p>
+      <div class="form-group">
+        <label for="fp-email">Account Email <span aria-hidden="true">*</span></label>
+        <input type="email" id="fp-email" class="form-control" required placeholder="name@company.com" autofocus>
+      </div>
+      <div class="form-group">
+        <label for="fp-new-password">New Password <span aria-hidden="true">*</span></label>
+        <input type="password" id="fp-new-password" class="form-control" required minlength="6" placeholder="Minimum 6 characters">
+      </div>
+      <div id="fp-status" class="form-error" aria-live="polite" style="margin-bottom:0.75rem;"></div>
+      <div class="modal-footer" style="margin:0 -1.25rem -1.25rem;">
+        <button type="button" class="btn btn-secondary" data-close-dialog="forgot-password-modal">Cancel</button>
+        <button type="submit" class="btn btn-primary">Update Password</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script defer src="js/app.js"></script>
+  <script defer src="js/auth.js"></script>
+</body>
+</html>
