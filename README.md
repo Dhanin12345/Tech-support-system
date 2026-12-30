@@ -76,25 +76,34 @@ No build tools, package managers, or backend servers are required.
 
 ## 6. Deployment Instructions
 
-### GitHub Repository Preparation
+### GitHub Repository Setup (`Dhanin12345/Tech-support-system`)
 ```bash
 git init
 git add .
-git commit -m "Initial commit: SupportPro Tech Support System (WD-SW-004)"
+git commit -m "first commit"
 git branch -M main
-git remote add origin https://github.com/<your-username>/SupportPro.git
+git remote add origin https://github.com/Dhanin12345/Tech-support-system.git
 git push -u origin main
 ```
 
+To push future updates after editing files:
+```bash
+git add .
+git commit -m "Update SupportPro features"
+git push
+```
+
 ### Deploy on GitHub Pages
-1. Push the repository to GitHub.
-2. Go to **Repository Settings → Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Choose branch `main` and folder `/ (root)`, then click **Save**.
-5. Access your live site at `https://<your-username>.github.io/SupportPro/login.html`.
+1. Open your repository on GitHub: `https://github.com/Dhanin12345/Tech-support-system`
+2. Go to **Settings → Pages** in the top repository menu.
+3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+4. Select branch **`main`** and folder **`/ (root)`**, then click **Save**.
+5. Wait 1–2 minutes for deployment, then open your live site at:
+   - Login page: `https://dhanin12345.github.io/Tech-support-system/login.html`
+   - Dashboard entry: `https://dhanin12345.github.io/Tech-support-system/index.html`
 
 ### Deploy on Netlify
 1. Log in to [Netlify](https://app.netlify.com/).
-2. Click **Add new site → Deploy manually** (drag and drop the project folder) or **Import an existing project** from GitHub.
-3. Leave build command empty and set publish directory to `.` (root).
-4. Click **Deploy site**.
+2. Click **Add new site → Import an existing project** and select **GitHub → `Dhanin12345/Tech-support-system`** (or use **Deploy manually** by dragging and dropping the project folder).
+3. Leave **Build command** empty and set **Publish directory** to `.` (root).
+4. Click **Deploy site** and open `/login.html` on your generated `*.netlify.app` URL.
