@@ -210,7 +210,7 @@
       {
         id: 'TKT-1007',
         title: 'Request Quarterly Patch Compliance Summary',
-        category: 'Informational' === 'Security Issue' ? 'Security Issue' : 'Security Issue',
+        category: 'Security Issue',
         priority: 'Informational',
         status: 'Closed',
         customerId: 'CUS-2',

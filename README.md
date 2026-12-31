@@ -7,7 +7,7 @@
 ---
 
 ## 1. Overview
-**SupportPro** is a responsive, frontend-only SaaS technical support and helpdesk platform designed for Administrators, Support Agents, and Customers. It provides end-to-end ticket CRUD management, SLA deadline tracking, critical ticket escalation, simulated real-time live chat, a searchable knowledge base with FAQs, customer & agent management, interactive analytics, 1–5 star CSAT feedback surveys, and CSV/print-ready PDF reporting.
+**SupportPro** is a responsive, frontend-only SaaS technical support and helpdesk platform designed for Administrators, Support Agents, and Customers. It provides end-to-end ticket CRUD management, SLA deadline tracking, critical ticket escalation, simulated real-time live chat, a searchable knowledge base with FAQs, customer & agent management, interactive analytics, 1–5 star CSAT feedback surveys, CSV/print-ready PDF reporting, and a built-in **AI Copilot** (`js/ai.js`).
 
 ---
 
@@ -37,6 +37,7 @@ SupportPro/
 ├── assets/
 │   ├── icons/logo.svg
 │   └── images/support-hero.svg
+├── DESIGN_SYSTEM.md    # 12-screen UI/UX design tokens & component specifications
 ├── README.md
 └── PROJECT_REPORT.md
 ```
@@ -62,9 +63,9 @@ No build tools, package managers, or backend servers are required.
 ## 4. Demo Login Credentials
 | Role | Email | Password | Portal Capabilities |
 | :--- | :--- | :--- | :--- |
-| **Admin** | `admin@supportpro.io` | `Admin@123` | Full access to all 10 modules (Dashboard, Tickets, Chat, KB, Customers, Agents, Analytics, Feedback, Reports, Settings/Backup) |
-| **Agent** | `agent@supportpro.io` | `Agent@123` | Dashboard, Ticket Operations, Live Chat, Knowledge Base, Customers, Analytics, Feedback, Reports, Settings |
-| **Customer** | `customer@supportpro.io` | `Customer@123` | Customer Ticket View & Creation, Live Chat, Knowledge Base & FAQs, Feedback Surveys, Settings |
+| **Admin** | `admin@supportpro.io` | `Admin@123` | Full access to all 11 modules (Dashboard, Tickets, Chat, KB, AI Copilot, Customers, Agents, Analytics, Feedback, Reports, Settings/Backup) |
+| **Agent** | `agent@supportpro.io` | `Agent@123` | Dashboard, Ticket Operations, Live Chat, Knowledge Base, AI Copilot, Customers, Analytics, Feedback, Reports, Settings |
+| **Customer** | `customer@supportpro.io` | `Customer@123` | Customer Ticket View & Creation, Live Chat, Knowledge Base & FAQs, AI Copilot, Feedback Surveys, Settings |
 
 ---
 

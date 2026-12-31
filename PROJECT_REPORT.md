@@ -4,6 +4,7 @@
 **Company:** Data Alcott Systems  
 **Domain:** Tech Support Technology (IT & Customer Support Services)  
 **Project Type:** Frontend SaaS Web Application  
+**Repository:** `https://github.com/Dhanin12345/Tech-support-system`  
 
 ---
 
@@ -15,22 +16,23 @@ The objective of **SupportPro** is to design and implement a complete, responsiv
 ## 2. Technologies Used
 - **HTML5:** Semantic landmarks (`<header>`, `<aside>`, `<main>`, `<search>`), native `<dialog>` modals and navigation drawers, accessible tables and form validation constraints.
 - **CSS3:** Custom design tokens (`#DC2626` primary, `#FFFFFF` secondary, `#F8FAFC` background, `#FEE2E2` accent, `#1E293B` slate text), `light-dark()` + `meta[name="color-scheme"]` theme switching, CSS Grid, Flexbox, `@container` responsive stacked tables, and `@media print` stylesheets.
-- **JavaScript (ES6+):** Modular architecture across 11 files (`app.js`, `auth.js`, `dashboard.js`, `tickets.js`, `chat.js`, `knowledge.js`, `customers.js`, `agents.js`, `analytics.js`, `feedback.js`, `reports.js`).
+- **JavaScript (ES6+):** Modular architecture across 12 files (`app.js`, `auth.js`, `dashboard.js`, `tickets.js`, `chat.js`, `knowledge.js`, `customers.js`, `agents.js`, `analytics.js`, `feedback.js`, `reports.js`, `ai.js`).
 - **Persistence:** `LocalStorage` (`supportpro_data_v1`) with JSON export/import backup and demo reset.
 - **Visualization & Icons:** Chart.js 4.x (with built-in Canvas 2D fallback), Font Awesome 6, Google Fonts (`Inter`).
 
 ---
 
 ## 3. Implemented Features & Modules
-1. **Authentication & Role Management (`login.html`, `register.html`, `auth.js`):** Email/password validation, password visibility toggle, remember-me persistence, one-click demo login buttons, role-based access (`admin`, `agent`, `customer`), and logout.
-2. **Operations Dashboard (`dashboard.js`):** 9 live KPI cards, Ticket Status doughnut chart, Priority Distribution bar chart, Recent Tickets quick view, Activity Audit Log, and Agent Performance Overview.
-3. **Ticket Management (`tickets.js`):** Full CRUD, 6 IT categories, 5 priorities with automatic SLA hours, 5 statuses, search & multi-filter bar, sortable columns, ticket history timeline, agent assignment, and Critical escalation.
-4. **Live Support Chat (`chat.js`):** Multi-thread conversation list, chat search, online/offline presence toggle, unread counters, timestamps, and simulated automatic replies.
-5. **Knowledge Base (`knowledge.js`):** Article CRUD, category filtering, keyword search, view & like counters, step-by-step troubleshooting reader modal, and expandable FAQs.
-6. **Customer & Agent Management (`customers.js`, `agents.js`):** Customer directory with ticket history viewer; Agent roster with specializations, live availability status, workload count, and resolution rates.
-7. **Ticket Analytics (`analytics.js`):** 6 interactive charts covering 7-day created vs. resolved trends, category distribution, priority breakdown, average resolution hours, agent comparison, and CSAT distribution.
-8. **Feedback & Surveys (`feedback.js`):** Interactive 1–5 star rating widget, written comments, average score & CSAT percentage calculation, and feedback history.
-9. **Reports & Bonus Features (`reports.js`, `app.js`):** Date-filtered Ticket/Agent/Customer/Resolution reports, CSV export, print-to-PDF layout, dark/light mode toggle, browser desktop notification permission, simulated email notification log, and JSON backup/restore.
+1. **Authentication & Role Management (`login.html`, `register.html`, `auth.js`):** Email/password validation, phone capture on registration, password visibility toggle, remember-me persistence, Forgot Password modal, one-click demo login buttons, role-based access (`admin`, `agent`, `customer`), and logout.
+2. **Operations Dashboard (`dashboard.js`):** Personalized welcome banner, 9 live KPI cards, Ticket Status doughnut chart, Priority Distribution bar chart, Recent Tickets quick view, Activity Audit Log, and Agent Performance Overview.
+3. **Ticket Management (`tickets.js`):** Full CRUD, 6 IT categories, 5 priorities with automatic SLA hours, 5 statuses, search & multi-filter bar, sortable columns, table pagination, multi-file attachment metadata UI, ticket history timeline, agent assignment, Critical escalation, and styled confirmation dialog.
+4. **Live Support Chat (`chat.js`):** Multi-thread conversation list, chat search, online/offline presence toggle, customer company header badge, unread counters, timestamps, emoji tray, file attachment trigger, and simulated automatic replies.
+5. **Knowledge Base (`knowledge.js`):** Article CRUD, category filtering, keyword search, `★ Popular` badges, view/helpful/not-helpful counters, step-by-step troubleshooting reader modal, and expandable FAQs.
+6. **AI Copilot (`ai.js`):** Cross-browser Local Smart AI engine (plus optional user-supplied Gemini API key in Settings) providing one-click **AI Auto-Triage** in ticket creation, **AI Summarize & Draft Reply** in ticket details, **AI Draft Reply** in live chat, and an interactive **AI Copilot** Q&A workspace.
+7. **Customer & Agent Management (`customers.js`, `agents.js`):** Customer overview KPIs, directory with ticket history viewer; Agent roster with specializations, live availability status, workload count, resolution rates, and performance star ratings.
+8. **Ticket Analytics (`analytics.js`):** Date-range filtering and 6 interactive charts covering 7-day created vs. resolved trends, category distribution, priority breakdown, average resolution hours, agent comparison, and CSAT distribution.
+9. **Feedback & Surveys (`feedback.js`):** Interactive 1–5 star rating widget, written comments, average score & CSAT percentage calculation, 5-star distribution bars, rating filters, and feedback history.
+10. **Reports & Settings (`reports.js`, `app.js`):** Date-filtered Ticket/Agent/Customer/Resolution reports, CSV export, print-to-PDF layout, editable Profile Settings, dark/light mode toggle, browser desktop notification permission, simulated email notification log, and JSON backup/restore.
 
 ---
 
@@ -53,6 +55,7 @@ The objective of **SupportPro** is to design and implement a complete, responsiv
 - [x] Verify all Dashboard & Analytics charts and calculations
 - [x] Submit 1–5 star Feedback surveys and verify CSAT score updates
 - [x] Generate date-filtered Reports, export CSV, and trigger Print/PDF preview
+- [x] Test AI Copilot: AI Auto-Triage in ticket modal, AI Summarize in ticket details, AI Draft Reply in Live Chat, and AI Q&A prompts
 - [x] Toggle Dark/Light mode, verify LocalStorage persistence across reloads, Export/Import JSON backup
 - [x] Verify responsive layouts across Desktop, Tablet, and Mobile viewports
 
@@ -76,8 +79,9 @@ The objective of **SupportPro** is to design and implement a complete, responsiv
 5. `05-live-chat.png` — Live Chat interface with active conversation and simulated agent reply.
 6. `06-knowledge-base.png` — Knowledge Base article cards and troubleshooting guide modal.
 7. `07-analytics-charts.png` — Interactive 6-chart Analytics view.
-8. `08-reports-csv-print.png` — Reports module with CSV export & print-ready layout.
-9. `09-mobile-responsive.png` — Mobile viewport (390px) showing stacked cards and navigation drawer.
+8. `08-ai-copilot.png` — AI Copilot workspace, AI Auto-Triage banner, and Live Chat AI Draft Reply.
+9. `09-reports-csv-print.png` — Reports module with CSV export & print-ready layout.
+10. `10-mobile-responsive.png` — Mobile viewport (390px) showing stacked cards and navigation drawer.
 
 ---
 
